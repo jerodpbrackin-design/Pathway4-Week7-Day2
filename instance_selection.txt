@@ -1,0 +1,32 @@
+EC2 Instance Types
+
+1. Breaking Down the Instance Name m5.2xlarge
+
+m
+The letter "m" represents the instance family. In this case, "m" stands for General Purpose instances, which provide a balanced mix of compute, memory, and networking resources.
+
+5
+The number "5" represents the generation of the instance. Higher generations are newer and usually provide better performance and efficiency compared to older generations.
+
+2xlarge
+The term "2xlarge" represents the size of the instance. Larger sizes provide more CPU, memory, bandwidth, and overall resources than smaller instance sizes.
+
+--------------------------------------------------
+
+2. Workload Mapping Case Studies
+
+The Startup Web Server
+For a small or medium-sized project that needs a balanced mix of compute, memory, and networking, the best option is a General Purpose instance.
+The AWS Free Tier includes the t2.micro or t3.micro instance family for learning and small workloads. These instances are good for student projects, testing, and lightweight web servers.
+
+--------------------------------------------------
+
+The High-Speed BI Reporting Engine
+For a Business Intelligence application that performs large imports, direct database connections, and real-time data manipulation, the best option is a Memory Optimized instance.
+High memory capacity is important because the application needs to quickly process and store large amounts of data in memory for fast access and better performance.
+
+--------------------------------------------------
+
+The High-Concurrency Ticketing Platform
+For a concert ticketing system with massive spikes in transactional requests, the best option is a Storage Optimized instance.
+Storage optimized instances provide very high disk throughput and high IOPS, which helps the system handle heavy workloads and large amounts of simultaneous database activity without crashing.
